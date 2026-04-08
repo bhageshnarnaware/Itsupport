@@ -1,0 +1,20 @@
+2026-04-08 08:07:40,011 - app - INFO - Chat - session=test-123 msg=hello
+2026-04-08 08:08:53,057 [INFO] app: ✓ Chatbot loaded with 30 rules
+2026-04-08 08:08:53,113 [INFO] app: ✓ Database ready at /tmp/final_test.db
+2026-04-08 08:08:53,151 [INFO] app: chat sid=abc msg='hello'
+2026-04-08 08:08:53,164 [INFO] app: chat sid=abc msg='internet not working'
+2026-04-08 08:08:53,186 [INFO] app: ticket IT-20260408-0001 created for ali@test.com
+2026-04-08 08:27:39,868 [INFO] app: ✓ Chatbot loaded with 30 rules
+2026-04-08 08:27:39,925 [INFO] app: ✓ Database ready at /tmp/route_test.db
+2026-04-08 08:27:48,842 [INFO] app: ✓ Chatbot loaded with 30 rules
+2026-04-08 08:27:48,891 [INFO] app: ✓ Database ready at /tmp/secret_test.db
+2026-04-08 08:27:48,927 [INFO] app: chat sid=11703014-7171-4f57-b546-8fcb8d47f53a msg='hello'
+2026-04-08 08:28:13,435 [INFO] app: ✓ Chatbot loaded with 30 rules
+2026-04-08 08:28:13,485 [INFO] app: ✓ Database ready at /tmp/jinja_test.db
+2026-04-08 08:28:13,519 [INFO] app: chat sid=38a4d781-ef0d-4317-8e18-68ab7e4b51b9 msg='test'
+2026-04-08 08:29:25,652 [INFO] app: ✓ Chatbot loaded with 30 rules
+2026-04-08 08:29:25,714 [INFO] app: ✓ Database ready at /tmp/tickets.db
+2026-04-08 08:29:25,757 [INFO] app: chat sid=071bd277-20f5-4560-a48f-81ca7ce0914b msg='hello'
+2026-04-08 08:29:25,774 [INFO] app: chat sid=071bd277-20f5-4560-a48f-81ca7ce0914b msg='vpn not connecting'
+2026-04-08 08:29:25,789 [INFO] app: chat sid=071bd277-20f5-4560-a48f-81ca7ce0914b msg='printer offline'
+2026-04-08 08:29:25,814 [INFO] app: ticket IT-20260408-0001 created for ali@x.com

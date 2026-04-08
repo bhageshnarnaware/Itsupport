@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ai-it-helpdesk-bot
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120 --preload --log-level info
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FLASK_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /tmp/database/tickets.db
+      - key: LOG_LEVEL
+        value: INFO
+    healthCheckPath: /health
